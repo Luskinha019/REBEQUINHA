@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para Rebeca 💖</title>
+<style>
+  body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x:hidden;
+    background:#fff6f9;
+  }
+  /* Carta inicial */
+  #carta-inicial{
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#ffe4ef;
+    z-index:50;
+    flex-direction:column;
+  }
+  #carta-inicial h1{
+    font-size:4em;
+    color:#7a2d4f;
+    margin-bottom:40px;
+    text-align:center;
+  }
+  #selinho{
+    width:120px;
+    height:120px;
+    cursor:pointer;
+    transition: transform 0.3s ease;
+  }
+  #selinho:hover{transform: scale(1.2);}
+
+  /* Fundo animado com fotos */
+  .background-slider{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:0;
+    overflow:hidden;
+    pointer-events:none;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+  }
+  .slider-row{
+    display:flex;
+    gap:15px;
+    animation:scrollLeft 40s linear infinite;
+  }
+  .slider-row img{
+    width:100px;
+    height:100px;
+    object-fit:cover;
+    border-radius:10px;
+    opacity:0.7;
+  }
+  .slider-row img:hover{transform:scale(1.2);opacity:1;}
+  .slider-row:nth-child(even){animation-direction:reverse;animation-duration:50s;}
+  @keyframes scrollLeft{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+
+  /* Poema */
+  main{position:relative; z-index:5;}
+  section{
+    padding:60px 20px;
+    max-width:800px;
+    margin:auto;
+    background: rgba(255,255,255,0.7);
+    border-radius: 15px;
+  }
+  h1{color:#7a2d4f;text-align:center;margin-bottom:30px;}
+  .poem-line{
+    font-size:26px;
+    margin:25px 0;
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.8s ease;
+    color:#2a2230;
+    text-align:center;
+  }
+  .show{opacity:1; transform:translateY(0);}
+  .poem-final{font-size:28px; font-weight:bold; margin-top:40px; text-align:center;}
+
+  /* Corações caindo */
+  .hearts{
+    position:fixed;
+    top:0; left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:15;
+    overflow:hidden;
+  }
+  .hearts span{
+    position:absolute;
+    display:block;
+    width:15px;
+    height:15px;
+    clip-path: polygon(50% 0%, 61% 14%, 75% 14%, 85% 25%, 85% 38%, 75% 50%, 50% 80%, 25% 50%, 15% 38%, 15% 25%, 25% 14%, 39% 14%);
+    animation:fall linear infinite;
+    opacity:0.8;
+  }
+  @keyframes fall{
+    0%{transform: translateY(-50px) translateX(0) rotate(0deg); opacity:0;}
+    10%{opacity:1;}
+    50%{transform: translateY(50vh) translateX(20px) rotate(180deg);}
+    100%{transform: translateY(100vh) translateX(-20px) rotate(360deg); opacity:0;}
+  }
+
+  /* Spotify */
+  .spotify-player{
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 20;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    width: 300px;
+    height: 80px;
+  }
+</style>
+</head>
+<body>
+
+<!-- Carta inicial -->
+<div id="carta-inicial">
+  <h1>Para Rebeca 💌</h1>
+  <img id="selinho" src="istockphoto-1369311040-612x612.jpg" alt="Selinho">
+  <p>Clique no beijo para abrir a carta Rebequinha </p> <img src="92fdd8211dc7f1a82c4e64382511561f.jpg" alt="Lucabeca">
+</div>
+
+<!-- Fundo animado -->
+<div class="background-slider">
+  <div class="slider-row">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+  </div>
+  <div class="slider-row">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+  </div>
+  <div class="slider-row">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+  </div>
+  <div class="slider-row">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+  </div>
+  <div class="slider-row">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+  </div>
+  <div class="slider-row">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+    <img src="IMG-20250807-WA0134.jpg">
+    <img src="IMG-20250811-WA0016.jpg">
+    <img src="IMG-20250807-WA0124.jpg">
+  </div>
+</div>
+
+<main>
+<section>
+  <h1>Desce devagar, isso é pra você...</h1>
+  <div class="poem-line">A primeira vez que te encontrei pessoalmente</div>
+  <div class="poem-line">foi como ver uma estrela cadente caindo sobre meus olhos.</div>
+  <div class="poem-line">Cada selinho seu foi como um anjo chegando</div>
+  <div class="poem-line">num momento difícil da minha vida e dizendo:</div>
+  <div class="poem-line">"Ei, relaxa, eu tô aqui."</div>
+  <div class="poem-line">Te amo em cada detalhe, Rebeca.</div>
+  <div class="poem-line">Amo a sua voz, que soa como melodia nos meus dias nublados.</div>
+  <div class="poem-line">Amo o seu sorriso, luz que ilumina até minhas sombras.</div>
+  <div class="poem-line">Amo o seu cabelo, cada fio é um traço de arte que o vento admira.</div>
+  <div class="poem-line">Amo o seu olhar, profundo, capaz de parar o tempo quando me encontra.</div>
+  <div class="poem-line">Amo o seu carinho, que faz do meu peito um lar seguro.</div>
+  <div class="poem-line">Amo a sua beleza, que não é só no rosto, mas transborda na alma.</div>
+  <div class="poem-line">Amo o seu cheiro, que fica na memória como lembrança doce.</div>
+  <div class="poem-line">Amo o conforto que só você sabe dar, quando o mundo pesa.</div>
+  <div class="poem-line">Eu vou te esperar ansiosamente, Rebeca,</div>
+  <div class="poem-line">porque já conversei com muitas mulheres</div>
+  <div class="poem-line">e nenhuma me deixou nesse conforto que você me deu.</div>
+  <div class="poem-line">Você não querer nada agora até é bom pra mim,</div>
+  <div class="poem-line">que não consigo sustentar um relacionamento agora, ksksk.</div>
+  <div class="poem-line">Olha o nível do cara emocionado que você conheceu</div>
+  <div class="poem-line">num joguinho online.</div>
+  <div class="poem-line poem-final">
+    EU LUCAS JUAN DE SENA LIMA VOU LHE-AGUARDAR TRANQUILAMENTE REBEQUINHA ❤️
+    <img src="8c88b9bf43341ce64919429502cd4fb6.jpg">
+  </div>
+</section>
+</main>
+
+<div class="hearts"></div>
+
+<div class="spotify-player">
+  <iframe src="https://open.spotify.com/embed/track/52dZKJz3FKnECt0LOxv37x" width="300" height="80" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+</div>
+
+<script>
+  // Animação de abertura da carta
+  document.getElementById('selinho').addEventListener('click', ()=>{
+    document.getElementById('carta-inicial').style.display='none';
+    
+    // Mostrar poema gradualmente
+    const lines = document.querySelectorAll('.poem-line');
+    lines.forEach((line,index)=>{
+      setTimeout(()=>{line.classList.add('show');}, index*800);
+    });
+  });
+
+  // Corações
+  const heartsContainer = document.querySelector('.hearts');
+  const colors = ["#ff4d6d","#ff85a2","#ffb3c6","#ff7f9b","#ff1a47"];
+  const numHearts = 40;
+  for(let i=0;i<numHearts;i++){
+    const heart = document.createElement('span');
+    heart.style.left = Math.random()*100 + 'vw';
+    heart.style.background = colors[Math.floor(Math.random()*colors.length)];
+    heart.style.animationDuration = (5 + Math.random()*5) + 's';
+    heart.style.animationDelay = Math.random()*10 + 's';
+    heart.style.transform = `scale(${0.5 + Math.random()})`;
+    heartsContainer.appendChild(heart);
+  }
+</script>
+</body>
+</html>
